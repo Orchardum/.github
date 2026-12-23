@@ -4,9 +4,17 @@ Orchardum is an independent AI research lab exploring
 how intelligence can improve its own capacity to learn,
 explore, and discover.
 
-## Research
+## Featured research
 
-Our research centers on three interconnected questions.
+**[Can a Discovery Improve the Next Improver?](https://github.com/Orchardum/rsi-eval/blob/136275a2e09d760011c153290908c0019ca04efb/paper/Orchardum-Paper-005-Preprint.pdf)**
+
+William Xu · December 2026 · Preprint
+
+Two teaching rules met all four criteria in the same 44 of 48 training blocks. How much can we tell about their relative performance if we lose the pairings between results?
+
+[Explore the code and data](https://github.com/Orchardum/research/tree/rsi-eval) · [Research archive](https://github.com/Orchardum/research)
+
+## Research questions
 
 ### Recursive Self-Improvement
 
